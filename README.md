@@ -19,7 +19,7 @@ These days: backend APIs in Elixir, AR tools for university research, and whatev
 | | |
 |---|---|
 | **Backend Engineer** @ [Evercam](https://evercam.io) | Backend services with **Elixir/Erlang** & **Phoenix** for construction camera & site monitoring |
-| **Web Developer** @ [LIUM](https://mixap-lium.univ-lemans.fr/) | AR research tool for university teachers — **React 18**, **MindAR**, **YOLO** object detection |
+| **Web Developer (contractor)** @ [LIUM](https://mixap-lium.univ-lemans.fr/) | AR research tool for university teachers — **React 18**, **MindAR**, **YOLO** object detection |
 
 ---
 
